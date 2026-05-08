@@ -8,8 +8,12 @@
 行列10輸入法鍵碼表的版權，屬廖明德先生與葉光哲先生共有。惟依行列輸入法**公開授權**使用之精神，歡迎各位朋友**無償**引用、散布（複製）。為使本輸入法符合各家作業平台及使用環境，亦歡迎使用者修改本檔案；惟請於所修改之原始檔或說明文字中，註明檔案來源及版次資訊（如：「本輸入法係修改自行列 10 鍵數字輸入法 (array10a) for LIME, v2023-1.0」），以因應未來本輸入法表格版本後續更新時，可提醒修正者或使用者配合維護。
 
 ## 智慧手機如何使用行列10？
-* Android 平台推薦使用 LIME，匯入行列10 的方法請[參考此處](https://github.com/gontera/array30/wiki/LIME-%E6%95%99%E5%AD%B8-(1)%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8-LIME-%E4%B8%8A%E9%9D%A2%E5%8C%AF%E5%85%A5%E6%96%B0%E7%89%88%E7%9A%84%E8%A1%8C%E5%88%97%E9%8D%B5%E7%A2%BC%E8%A1%A8)；或亦可使用已內建行列10 的 gcin for Android。
-* iOS/iPadOS 平台推薦使用 Frankie（付費版）或 OkidoKey（免費版），均已內建支援行列10。
+### Andriod
+* LIME：版本 6.x 已內建本站提供的 array10a-v2023-1.0 鍵碼表。未來如行列10鍵碼表有更新時，請[參考此處](https://github.com/gontera/array30/wiki/LIME-%E6%95%99%E5%AD%B8-(1)%EF%BC%9A%E5%A6%82%E4%BD%95%E5%9C%A8-LIME-%E4%B8%8A%E9%9D%A2%E5%8C%AF%E5%85%A5%E6%96%B0%E7%89%88%E7%9A%84%E8%A1%8C%E5%88%97%E9%8D%B5%E7%A2%BC%E8%A1%A8)自行匯入 LIME 使用。
+* gcin for Android：內建的行列10 鍵碼表是早期有 bug 的版本，強烈建議自本站下載新版表格後，自行匯入 gcin 使用。匯入的方法詳參[此處](https://github.com/gontera/array30/wiki/gcin-for-Android-%E6%95%99%E5%AD%B8-(3)%EF%BC%9A%E6%8E%9B%E8%BC%89%E6%96%B0%E7%89%88%E8%A1%8C%E5%88%97%E8%BC%B8%E5%85%A5%E6%B3%95%E6%A8%A1%E7%B5%84)說明。
+* UrKeyboard。
+### iOS/iPadOS
+推薦使用 Frankie（付費版）/OkidoKey（免費版），或是 UrKeyboard，均已內建支援行列10。
 
 ## 行列10與行列30取碼差異
 1. 輸入文字時，行列30 係以「鍵位」代表字根，如字根「日」之字根碼為 01，即對應到英文鍵盤的 "P" 鍵；而行列10 為直接輸入字根碼 (01)（其餘字根均依此類推）。
