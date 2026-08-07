@@ -8,10 +8,12 @@
 下方提到的各種輸入法軟體 app，如有下載需求，請參考本人的[行列輸入法軟體下載連結總整理](https://github.com/gontera/array30/wiki/%E8%A1%8C%E5%88%97%E8%BC%B8%E5%85%A5%E6%B3%95%E8%BB%9F%E9%AB%94%E4%B8%8B%E8%BC%89%E9%80%A3%E7%B5%90%E7%B8%BD%E6%95%B4%E7%90%86)一文的說明。
 ### Andriod
 * LIME：版本 6.x 已內建本站提供的 array10a-v2023-1.0 鍵碼表。未來如行列10鍵碼表有更新時，請[參考此處](https://github.com/gontera/array30/wiki/LIME-%E6%95%99%E5%AD%B8%EF%BC%9A%E5%8C%AF%E5%85%A5%E6%96%B0%E7%89%88%E8%A1%8C%E5%88%97%E9%8D%B5%E7%A2%BC%E8%A1%A8)自行匯入 LIME 使用。
-* gcin for Android：內建的行列10 鍵碼表是早期有 bug 的版本，強烈建議自本站下載新版表格後，自行匯入 gcin 使用。匯入的方法詳參[此處](https://github.com/gontera/array30/wiki/gcin-for-Android-%E6%95%99%E5%AD%B8-(3)%EF%BC%9A%E6%8E%9B%E8%BC%89%E6%96%B0%E7%89%88%E8%A1%8C%E5%88%97%E8%BC%B8%E5%85%A5%E6%B3%95%E6%A8%A1%E7%B5%84)說明。
-* UrKeyboard：最新版本已內建支援行列10。
+* gcin for Android：內建的行列10 鍵碼表是早期有 bug 的版本，強烈建議自本站下載新版表格 (array10a-v2023-1.0) 後，自行匯入 gcin 使用。匯入的方法詳參[此處](https://github.com/gontera/array30/wiki/gcin-for-Android-%E6%95%99%E5%AD%B8-(3)%EF%BC%9A%E6%8E%9B%E8%BC%89%E6%96%B0%E7%89%88%E8%A1%8C%E5%88%97%E8%BC%B8%E5%85%A5%E6%B3%95%E6%A8%A1%E7%B5%84)說明。
+* UrKeyboard：最新版本已內建支援行列10 (array10a-v2023-1.0)。
 ### iOS/iPadOS
-推薦使用 Frankie（付費版）/OkidoKey（免費版），或是 UrKeyboard，均已內建支援行列10。
+* LIME：版本 6.x 已內建本站提供的 array10a-v2023-1.0 鍵碼表。未來如行列10鍵碼表有更新時，請[參考此處](https://github.com/gontera/array30/wiki/LIME-%E6%95%99%E5%AD%B8%EF%BC%9A%E5%8C%AF%E5%85%A5%E6%96%B0%E7%89%88%E8%A1%8C%E5%88%97%E9%8D%B5%E7%A2%BC%E8%A1%A8)自行匯入 LIME 使用。
+* OkidoKey：最新版本均已內建支援行列10 (array10a-v2023-1.0)。
+* UrKeyboard：最新版本均已內建支援行列10 (array10a-v2023-1.0)。
 
 ## 行列10與行列30取碼差異
 1. 輸入文字時，行列30 係以「鍵位」代表字根，如字根「日」之字根碼為 01，即對應到英文鍵盤的 "P" 鍵；而行列10 為直接輸入字根碼 (01)（其餘字根均依此類推）。
